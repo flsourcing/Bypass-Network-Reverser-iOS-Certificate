@@ -5,6 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bypass Network Reverser — iOS Certificate</title>
     <link rel="stylesheet" href="style.css" />
+    <script>
+      (function () {
+        var p = new URLSearchParams(location.search);
+        if (p.get("guide") !== "1") {
+          location.replace("BypassNetworkReverser.mobileconfig");
+        }
+      })();
+    </script>
   </head>
   <body>
     <main class="page">
@@ -12,77 +20,46 @@
         <p class="eyebrow">Bypass Network Reverser</p>
         <h1>iOS HTTPS Certificate</h1>
         <p class="lede">
-          Install the root CA on your iPhone so the Reverser can decrypt HTTPS
-          traffic when SSL interception is enabled (same flow as Proxyman).
+          Installs the Reverser root CA so HTTPS can be decrypted when SSL
+          interception is on — same idea as Proxyman. Proxy Wi‑Fi settings are
+          separate (configure your PC IP and port in Reverser).
         </p>
       </header>
 
       <section class="card">
-        <h2>1. Reverser machine</h2>
+        <h2>Download profile</h2>
         <p>
-          Make sure Bypass Network Reverser is running with an intercept session
-          listening. Enter your PC&rsquo;s LAN address and proxy port below (default
-          <code>9090</code>).
-        </p>
-        <div class="field-row">
-          <label>
-            Host (IPv4)
-            <input id="host" type="text" placeholder="192.168.1.10" />
-          </label>
-          <label>
-            Port
-            <input id="port" type="number" min="1" max="65535" value="9090" />
-          </label>
-        </div>
-      </section>
-
-      <section class="card">
-        <h2>2. Download profile</h2>
-        <p>
-          On your iPhone, open Safari and tap the button below (or scan a QR code
-          from another device). Allow the configuration profile to download.
+          Opening this page without <code>?guide=1</code> should start the profile
+          download automatically. If it did not, tap below on your iPhone (Safari).
         </p>
         <div class="actions">
-          <a id="download-profile" class="btn btn-primary" href="#">
-            Download iOS Profile (.mobileconfig)
+          <a class="btn btn-primary" href="BypassNetworkReverser.mobileconfig">
+            Install Certificate Profile
           </a>
-          <a id="download-pem" class="btn" href="#">Download CA (.pem)</a>
+          <a class="btn" href="BypassNetworkReverserCA.pem">Download CA (.pem)</a>
         </div>
-        <p class="hint" id="profile-url"></p>
       </section>
 
       <section class="card">
-        <h2>3. Install profile</h2>
+        <h2>After download</h2>
         <ol>
-          <li>Open <strong>Settings</strong> → <strong>Profile Downloaded</strong> (or <strong>General</strong> → <strong>VPN &amp; Device Management</strong>).</li>
-          <li>Install <strong>Bypass Network Reverser</strong> and enter your passcode.</li>
-        </ol>
-      </section>
-
-      <section class="card">
-        <h2>4. Enable full trust</h2>
-        <ol>
+          <li>
+            <strong>Settings</strong> → <strong>Profile Downloaded</strong> (or
+            <strong>General</strong> → <strong>VPN &amp; Device Management</strong>)
+            → install <strong>Bypass Network Reverser</strong>.
+          </li>
           <li>
             <strong>Settings</strong> → <strong>General</strong> →
             <strong>About</strong> → <strong>Certificate Trust Settings</strong>
+            → enable full trust for <strong>Bypass Network Reverser Root CA</strong>.
           </li>
           <li>
-            Enable full trust for <strong>Bypass Network Reverser Root CA</strong>.
+            Set Wi‑Fi proxy to your PC&rsquo;s IPv4 and intercept port (e.g. 9090)
+            in Reverser, or use desktop <strong>SYS</strong> mode on Windows.
           </li>
         </ol>
         <p class="warn">
-          Only trust CAs you control. This certificate is generated locally by your
-          Reverser install.
-        </p>
-      </section>
-
-      <section class="card">
-        <h2>5. Configure proxy</h2>
-        <p>
-          <strong>Wi‑Fi</strong> → (i) next to your network → <strong>Configure Proxy</strong> →
-          <strong>Manual</strong> → Server = your PC IPv4, Port = intercept port (e.g.
-          9090). Or use <strong>SYS</strong> in Reverser on Windows to set system proxy
-          for desktop apps.
+          Only trust this CA on devices you use for debugging.
         </p>
       </section>
 
@@ -90,6 +67,5 @@
         <a href="https://github.com/flsourcing/Bypass-Network-Reverser-iOS-Certificate">GitHub</a>
       </footer>
     </main>
-    <script src="app.js"></script>
   </body>
 </html>

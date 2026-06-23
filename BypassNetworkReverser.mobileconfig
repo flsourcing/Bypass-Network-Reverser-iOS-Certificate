@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadCertificateFileName</key>
+      <string>BypassNetworkReverserCA.cer</string>
+      <key>PayloadContent</key>
+      <data>
+MIIDTzCCAjegAwIBAgIBATANBgkqhkiG9w0BAQsFADBMMSgwJgYDVQQDEx9CeXBhc3MgTmV0d29yayBSZXZlcnNlciBSb290IENBMSAwHgYDVQQKExdCeXBhc3MgTmV0d29yayBSZXZlcnNlcjAeFw0yNjA2MjMwOTA0MTRaFw0zNjA2MjMwOTA0MTRaMEwxKDAmBgNVBAMTH0J5cGFzcyBOZXR3b3JrIFJldmVyc2VyIFJvb3QgQ0ExIDAeBgNVBAoTF0J5cGFzcyBOZXR3b3JrIFJldmVyc2VyMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzPtjVqM0Znv5KO8QOb9sqfwRXR1IifGQIjeC/XR/gECmei0QQnfR+rc0KezeLceL+FjwQsNTfJEdCw+LUiYSSpYWiaHj9vm1BfoUmlCgAtwVFFteMwOydjisr1AOg8pz2NP4L14MckK9LQr123lXtLrQs9jnL1tXzNO+FubLAZn+YWCBFkWJSEX00LaqRlxtVxpnp7fzSdQ8oQHiPsQV3Dq4uE/GpUv9hnK1dgsullGDWM+dEMH+smnkP3Uzq3vyhYmIMZzXFtKfLhMZFB2epQEdw/y9j+pY9d47MEcykjRHsEEansWoWERhiLwoknqJR58VXgEjWHTvK9Xn5DPtvwIDAQABozwwOjAMBgNVHRMEBTADAQH/MAsGA1UdDwQEAwICpDAdBgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUHAwIwDQYJKoZIhvcNAQELBQADggEBAJRYW7jGrdD5jpvoXYXD+hMcmGvlS8EDm1qIki1ce5jOXVM5lrE4k0B1eKEXZ7Cq3wkCnOgPFbMvGPsJBIGF3zuZE8gi7Ebhs3811VyD3Hhguku+UP8wh4JyMLUlcOdhIxf+Iqs7WE845kVKOetECiMFvo5ARJnmPOB6luRYS4knchCApnFVUKXVp1ii6uITMG4bYdXow0VLc5+eOy621RKwRGKQwf8KLFB4AXjIYfaQmF1s8UjJXL/wm8E9EAInpICB5L8jPQP1PI1U4Kk/vmpuRUzaBKqBa4970bWTrMFX1T5rJ/cvMfsKu3PDSZYHFAg23qs1p2izRPtnBPKfe1Y=
+</data>
+      <key>PayloadDescription</key>
+      <string>Adds a trusted root certificate for HTTPS debugging with Bypass Network Reverser.</string>
+      <key>PayloadDisplayName</key>
+      <string>Bypass Network Reverser Root CA</string>
+      <key>PayloadIdentifier</key>
+      <string>com.bypass.networkreverser.ca</string>
+      <key>PayloadType</key>
+      <string>com.apple.security.root</string>
+      <key>PayloadUUID</key>
+      <string>8d5f9a3b-0c2e-5f7d-b4a9-3e6c0f2d5b81</string>
+      <key>PayloadVersion</key>
+      <integer>1</integer>
+    </dict>
+  </array>
+  <key>PayloadDescription</key>
+  <string>Install the Bypass Network Reverser root CA, then enable full trust in Certificate Trust Settings.</string>
+  <key>PayloadDisplayName</key>
+  <string>Bypass Network Reverser</string>
+  <key>PayloadIdentifier</key>
+  <string>com.bypass.networkreverser.profile</string>
+  <key>PayloadRemovalDisallowed</key>
+  <false/>
+  <key>PayloadType</key>
+  <string>Configuration</string>
+  <key>PayloadUUID</key>
+  <string>7c4e8f2a-9b1d-4e6c-a3f8-2d5b9e1c4a70</string>
+  <key>PayloadVersion</key>
+  <integer>1</integer>
+</dict>
+</plist>
