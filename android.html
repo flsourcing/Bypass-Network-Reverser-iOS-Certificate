@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bypass Network Reverser — Android Certificate</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">Bypass Network Reverser</p>
+        <h1>Android HTTPS Certificate</h1>
+        <p class="lede">
+          Install the Reverser root CA so HTTPS can be decrypted when SSL
+          interception is on. Set your device Wi‑Fi proxy to your PC IP and
+          intercept port from Reverser.
+        </p>
+      </header>
+
+      <section class="card">
+        <h2>Download CA</h2>
+        <p>
+          Tap below to download <strong>BypassNetworkReverserCA.pem</strong>,
+          then install it as a CA certificate on your device.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="BypassNetworkReverserCA.pem">
+            Download CA (.pem)
+          </a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Install on Android</h2>
+        <ol>
+          <li>
+            Open the downloaded <strong>.pem</strong> file or go to
+            <strong>Settings</strong> → <strong>Security</strong> →
+            <strong>Encryption &amp; credentials</strong> →
+            <strong>Install a certificate</strong> → <strong>CA certificate</strong>.
+          </li>
+          <li>
+            Pick the downloaded <strong>Bypass Network Reverser</strong> CA and
+            confirm the warning (debugging use only).
+          </li>
+          <li>
+            For Chrome and many apps, also allow user CAs in developer settings
+            if required on your Android version.
+          </li>
+          <li>
+            Set Wi‑Fi HTTP proxy to your PC IPv4 and intercept port shown in
+            Reverser (or use desktop <strong>SYS</strong> mode where supported).
+          </li>
+        </ol>
+        <p class="warn">
+          Only install this CA on devices you use for debugging.
+        </p>
+      </section>
+
+      <footer class="footer">
+        <a href="https://github.com/flsourcing/Bypass-Network-Reverser-iOS-Certificate">GitHub</a>
+        ·
+        <a href="index.html?guide=1">iOS install guide</a>
+      </footer>
+    </main>
+  </body>
+</html>

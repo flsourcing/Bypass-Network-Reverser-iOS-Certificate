@@ -7,6 +7,7 @@ GitHub Pages hosts a **self-contained** root CA profile (Proxyman-style). No PC 
 | URL | Purpose |
 |-----|---------|
 | [BypassNetworkReverser.mobileconfig](https://flsourcing.github.io/Bypass-Network-Reverser-iOS-Certificate/BypassNetworkReverser.mobileconfig) | **Auto-install** — open on iPhone Safari |
+| [android.html](https://flsourcing.github.io/Bypass-Network-Reverser-iOS-Certificate/android.html) | **Android** — download CA (.pem) + install steps |
 | [Site root](https://flsourcing.github.io/Bypass-Network-Reverser-iOS-Certificate/) | Redirects to profile download |
 | [?guide=1](https://flsourcing.github.io/Bypass-Network-Reverser-iOS-Certificate/?guide=1) | Install instructions only |
 
